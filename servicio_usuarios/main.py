@@ -6,7 +6,7 @@ import asyncpg
 from fastapi import FastAPI, HTTPException
 from prometheus_client import Counter, Histogram, make_asgi_app
 
-DB_DSN = os.getenv("DB_DSN", "postgresql://app:app@postgres:5432/cloud")
+DB_DSN = os.environ["DB_DSN"]  # viene de docker-compose (.env) o de un Secret en Kubernetes
 BUCKETS = (0.005, 0.01, 0.025, 0.05, 0.1, 0.25, 0.5, 1, 2.5, 5, 10, 30, 60)
 
 app = FastAPI()

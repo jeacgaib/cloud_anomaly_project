@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secretos y configuracion local
+.env
+*.local.yml
+
+# Sistema / editores
+.DS_Store
+.idea/
+.vscode/
+
+# Salidas temporales de detect.py
+*_detect.csv
+*_events.csv
+!results/**/*.csv

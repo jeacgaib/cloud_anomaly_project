@@ -58,6 +58,7 @@ data/  results/  models/    dataset, resultados y modelos entrenados
 
 ### 4.1 Levantar el escenario
 ```bash
+cp .env.example .env        # credenciales locales de PostgreSQL (no se suben a Git); cambia la contraseña
 docker compose up -d --build --remove-orphans
 docker compose ps
 curl http://localhost:8000/health
